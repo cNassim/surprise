@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Joyeux Anniversaire ! 🎂</title>
+    <meta name="description" content="Une surprise d'anniversaire spéciale pour ma sœur adorée">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Outfit:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Confetti canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Floating elements -->
+    <div class="floating-elements" id="floating-elements"></div>
+
+    <!-- Entrance overlay -->
+    <div class="entrance-overlay" id="entrance-overlay">
+        <div class="entrance-content">
+            <div class="gift-box" id="gift-box">
+                <div class="gift-lid" id="gift-lid">
+                    <div class="gift-bow"></div>
+                </div>
+                <div class="gift-body">
+                    <div class="gift-ribbon-v"></div>
+                    <div class="gift-ribbon-h"></div>
+                </div>
+            </div>
+            <p class="entrance-text">Clique sur le cadeau ! 🎁</p>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <main class="main-content" id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="sparkle-container" id="sparkle-container"></div>
+            <h1 class="title">
+                <span class="title-line title-line-1">Joyeux</span>
+                <span class="title-line title-line-2">Anniversaire</span>
+                <span class="title-line title-line-3">🎉</span>
+            </h1>
+            <p class="subtitle">Ma sœur adorée</p>
+        </section>
+
+        <!-- Cake Section -->
+        <section class="cake-section">
+            <div class="cake-container">
+                <img src="birthday_cake.webp" alt="Gâteau d'anniversaire" class="cake-image" id="cake-image">
+                <div class="cake-glow"></div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="message-section">
+            <div class="message-card" id="message-card">
+                <div class="card-decoration card-decoration-tl">✨</div>
+                <div class="card-decoration card-decoration-tr">🌟</div>
+                <div class="card-decoration card-decoration-bl">💫</div>
+                <div class="card-decoration card-decoration-br">⭐</div>
+                <h2 class="message-title">Un message pour toi 💌</h2>
+                <p class="message-text">
+                    En ce jour si spécial, je voulais te dire à quel point tu comptes pour moi.
+                    Tu es bien plus qu'une sœur, tu es ma meilleure amie, ma confidente, et une source 
+                    d'inspiration chaque jour.
+                </p>
+                <p class="message-text">
+                    Que cette nouvelle année t'apporte tout le bonheur, la réussite et l'amour que tu mérites.
+                    Tu es une personne extraordinaire et le monde a de la chance de t'avoir ! 🌸
+                </p>
+                <p class="message-signature">
+                    Avec tout mon amour ❤️
+                </p>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="wishes-section">
+            <h2 class="wishes-title">Mes vœux pour toi</h2>
+            <div class="wishes-grid">
+                <div class="wish-card" style="--delay: 0">
+                    <div class="wish-emoji">🌟</div>
+                    <p class="wish-text">Du bonheur à l'infini</p>
+                </div>
+                <div class="wish-card" style="--delay: 1">
+                    <div class="wish-emoji">💪</div>
+                    <p class="wish-text">La santé et l'énergie</p>
+                </div>
+                <div class="wish-card" style="--delay: 2">
+                    <div class="wish-emoji">🎓</div>
+                    <p class="wish-text">La réussite dans tout</p>
+                </div>
+                <div class="wish-card" style="--delay: 3">
+                    <div class="wish-emoji">💕</div>
+                    <p class="wish-text">Beaucoup d'amour</p>
+                </div>
+                <div class="wish-card" style="--delay: 4">
+                    <div class="wish-emoji">✈️</div>
+                    <p class="wish-text">De belles aventures</p>
+                </div>
+                <div class="wish-card" style="--delay: 5">
+                    <div class="wish-emoji">😄</div>
+                    <p class="wish-text">Des fous rires chaque jour</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer-section">
+            <div class="hearts-container" id="hearts-container"></div>
+            <p class="footer-text">🎂 Fait avec amour, rien que pour toi 🎂</p>
+            <div class="footer-hearts">❤️ 🧡 💛 💚 💙 💜</div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
